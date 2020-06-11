@@ -3,10 +3,3 @@
 ### Welcome to the Report_Maker wiki!
 
 Open-source software developed to ease the creation of reports related to the group Zenith Aerospace (EESC-USP)
-
-***
-
-
-[Learn more about Zenith](http://zenith.eesc.usp.br/wp/)
-
-[Check out our other projects!](https://github.com/zenitheesc)
