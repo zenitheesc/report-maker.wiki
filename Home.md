@@ -9,4 +9,4 @@ Open-source software developed to ease the creation of reports related to the gr
 
 [Learn more about Zenith](http://zenith.eesc.usp.br/wp/)
 
-[Check out our other projects](https://github.com/zenitheesc)
+[Check out our other projects!](https://github.com/zenitheesc)
