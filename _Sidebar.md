@@ -13,4 +13,4 @@
 > [Maíra Canal](https://github.com/mairacanal)
 
 ## Zenith's Latex Template
-> Guilherme Sobral de Albuquerque
+> [Guilherme Sobral de Albuquerque](https://github.com/sobralbuquerque)
