@@ -1,4 +1,4 @@
-![](https://github.com/zenitheesc/Report_Maker/blob/master/latex_generator/output/zenith-faixa.png)
+![](https://github.com/zenitheesc/Report_Maker/blob/master/Wiki/zenith-faixa.png)
 
 ### Welcome to the Report_Maker wiki!
 
