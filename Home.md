@@ -17,3 +17,11 @@ Even thought its main goal is to quickly generate statistics-related reports it 
 or
 
 `python3 -m pip install -r requirements.txt`
+
+then run main.py to launch the program.
+
+`python main.py`
+
+or
+
+`python3 main.py`
